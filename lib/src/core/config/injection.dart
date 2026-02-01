@@ -9,7 +9,7 @@ import 'package:weather_app_clean_arch/src/core/platform/method_channel.dart';
 import 'package:weather_app_clean_arch/src/features/weather/data/implements/battery_repo_impl.dart';
 import 'package:weather_app_clean_arch/src/features/weather/data/sources/sources.dart';
 import 'package:weather_app_clean_arch/src/features/weather/domain/repositories/battery_repo.dart';
-import 'package:weather_app_clean_arch/src/features/weather/domain/repositories/repositories.dart';
+import 'package:weather_app_clean_arch/src/features/weather/domain/repositories/weather_repo.dart';
 import 'package:weather_app_clean_arch/src/features/weather/domain/usecases/get_battery_info_usecase.dart';
 import 'package:weather_app_clean_arch/src/features/weather/domain/usecases/get_weather_usecase.dart';
 import 'package:weather_app_clean_arch/src/features/weather/presentation/bloc/weather_bloc.dart';

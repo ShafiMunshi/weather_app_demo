@@ -2,7 +2,7 @@ import 'package:dartz/dartz.dart';
 import 'package:weather_app_clean_arch/src/core/error/failure.dart';
 import 'package:weather_app_clean_arch/src/features/weather/domain/entities/weather_entity.dart';
 
-import '../repositories/repositories.dart';
+import '../repositories/weather_repo.dart';
 
 class GetWeatherUseCase {
   final WeatherRepository repository;

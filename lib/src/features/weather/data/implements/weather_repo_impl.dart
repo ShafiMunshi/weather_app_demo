@@ -8,7 +8,7 @@ import 'package:weather_app_clean_arch/src/core/error/failure.dart';
 import 'package:weather_app_clean_arch/src/features/weather/data/mappers/weather_mapper.dart';
 import 'package:weather_app_clean_arch/src/features/weather/domain/entities/weather_entity.dart';
 
-import '../../domain/repositories/repositories.dart';
+import '../../domain/repositories/weather_repo.dart';
 import '../sources/sources.dart';
 
 class WeatherRepositoryImp implements WeatherRepository {
